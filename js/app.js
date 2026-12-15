@@ -674,6 +674,8 @@
             </div>
         `;
 
+        bodyEl.scrollTop = 0;
+
         const copyLinkBtn = bodyEl.querySelector('[data-copy-project-link]');
         if (copyLinkBtn) {
             copyLinkBtn.addEventListener('click', () => {

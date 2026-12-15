@@ -3,7 +3,7 @@
  * Uses relative paths so offline caching works seamlessly on both root and subpath origins.
  */
 
-const CACHE_NAME = 'hassan-backend-3d-1544e02954';
+const CACHE_NAME = 'hassan-backend-3d-98499d7e9d';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
