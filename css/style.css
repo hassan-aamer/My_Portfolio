@@ -273,12 +273,13 @@ img {
     color: var(--bg-void);
     background: linear-gradient(135deg, var(--cyan), var(--emerald));
     box-shadow: 0 0 22px rgba(34, 211, 238, 0.4);
-    transform: perspective(300px) rotateX(8deg) rotateY(-10deg);
-    transition: transform 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.brand-lockup:hover .brand-cube {
-    transform: perspective(300px) rotateX(0deg) rotateY(0deg) scale(1.05);
+.brand-lockup:hover .brand-cube,
+.brand-lockup:focus-visible .brand-cube {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.6);
 }
 
 .brand-cube-sm {
