@@ -98,6 +98,50 @@ img {
     background: rgba(34, 211, 238, 0.55);
 }
 
+/* Inner scroll panels: thin, transparent-track scrollbar that stays inside the rounded corners.
+   Chromium ignores ::-webkit-scrollbar styling once scrollbar-color/width are set, so the
+   standard properties are scoped to browsers without ::-webkit-scrollbar (Firefox). */
+@supports not selector(::-webkit-scrollbar) {
+    .modal-card,
+    .cmd-list,
+    .terminal-body {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(148, 163, 184, 0.28) transparent;
+    }
+}
+
+.modal-card::-webkit-scrollbar-button,
+.cmd-list::-webkit-scrollbar-button,
+.terminal-body::-webkit-scrollbar-button {
+    display: none;
+}
+
+.modal-card::-webkit-scrollbar,
+.cmd-list::-webkit-scrollbar,
+.terminal-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal-card::-webkit-scrollbar-track,
+.cmd-list::-webkit-scrollbar-track,
+.terminal-body::-webkit-scrollbar-track {
+    background: transparent;
+    margin: 18px 0;
+}
+
+.modal-card::-webkit-scrollbar-thumb,
+.cmd-list::-webkit-scrollbar-thumb,
+.terminal-body::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.28);
+    border-radius: 999px;
+}
+
+.modal-card::-webkit-scrollbar-thumb:hover,
+.cmd-list::-webkit-scrollbar-thumb:hover,
+.terminal-body::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.55);
+}
+
 /* Focus Accessibility */
 :focus-visible {
     outline: 2px solid var(--cyan);
@@ -2108,7 +2152,7 @@ img {
     display: block;
     font-weight: 600;
     color: var(--text-primary);
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
 }
 
 .status-tag {

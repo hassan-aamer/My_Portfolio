@@ -41,6 +41,16 @@
             if (!this.container || !this.tags.length) return;
             this._updateRadius();
 
+            // Narrow screens can't fit every label legibly: keep the highest-weight tags.
+            const COMPACT_WIDTH = 420;
+            const COMPACT_MAX_TAGS = 20;
+            if ((this.container.getBoundingClientRect().width || 0) < COMPACT_WIDTH && this.tags.length > COMPACT_MAX_TAGS) {
+                const keep = new Set(
+                    [...this.tags].sort((a, b) => b.weight - a.weight).slice(0, COMPACT_MAX_TAGS)
+                );
+                this.tags = this.tags.filter((tag) => keep.has(tag));
+            }
+
             const points = buildFibonacciSphere(this.tags.length, 1);
             this.container.innerHTML = '';
 

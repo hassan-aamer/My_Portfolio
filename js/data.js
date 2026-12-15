@@ -25,9 +25,9 @@
         ],
         metrics: [
             { value: '5', label: 'Years in Production', meta: 'Java & PHP Stacks' },
-            { value: '15+', label: 'Systems Shipped', meta: 'Enterprise & SaaS' },
-            { value: '7', label: 'Service Saga Core', meta: 'E-Wallet Topology' },
-            { value: '24/7', label: 'Distributed Reliability', meta: 'Idempotent & Locked' }
+            { value: '13', label: 'Production Systems', meta: 'Across 3 Companies' },
+            { value: '244', label: 'APIs Chaos-Tested', meta: 'Shopak • Zero-500' },
+            { value: '216', label: 'Automated Tests', meta: '6,447 Assertions' }
         ],
         terminalCommands: {
             whoami: {
@@ -630,34 +630,6 @@
             ]
         },
         {
-            id: 'pos-saas',
-            title: 'POS SaaS Platform',
-            subtitle: 'SaaS Point of Sale',
-            categories: ['php'],
-            primaryStack: 'PHP • Laravel • MySQL • Redis',
-            featured: false,
-            summary: 'SaaS point-of-sale (POS) platform built with PHP and Laravel, backed by MySQL and Redis.',
-            architecture: {
-                services: [],
-                engineeringDecisions: []
-            },
-            links: []
-        },
-        {
-            id: 'crm-saas',
-            title: 'CRM SaaS Platform',
-            subtitle: 'SaaS CRM with Smart Assistant',
-            categories: ['php', 'ai'],
-            primaryStack: 'PHP • Laravel • MySQL • Redis',
-            featured: false,
-            summary: 'SaaS customer relationship management (CRM) platform built with PHP and Laravel, backed by MySQL and Redis, featuring an integrated smart assistant.',
-            architecture: {
-                services: [],
-                engineeringDecisions: []
-            },
-            links: []
-        },
-        {
             id: 'spring-ecommerce',
             title: 'Spring Boot E-Commerce Engine',
             subtitle: 'Modular REST API & Inventory Locking',
@@ -863,6 +835,34 @@
                     'Reconciled offline biometric and GPS punches cleanly into dynamic shift windows and overtime calculations.',
                     'Automated full-cycle payroll generation paired with dynamic bilingual (Arabic/English) exportable reports.'
                 ]
+            },
+            links: []
+        },
+        {
+            id: 'pos-saas',
+            title: 'POS SaaS Platform',
+            subtitle: 'SaaS Point of Sale',
+            categories: ['php'],
+            primaryStack: 'PHP • Laravel • MySQL • Redis',
+            featured: false,
+            summary: 'SaaS point-of-sale (POS) platform built with PHP and Laravel, backed by MySQL and Redis.',
+            architecture: {
+                services: [],
+                engineeringDecisions: []
+            },
+            links: []
+        },
+        {
+            id: 'crm-saas',
+            title: 'CRM SaaS Platform',
+            subtitle: 'SaaS CRM with Smart Assistant',
+            categories: ['php', 'ai'],
+            primaryStack: 'PHP • Laravel • MySQL • Redis',
+            featured: false,
+            summary: 'SaaS customer relationship management (CRM) platform built with PHP and Laravel, backed by MySQL and Redis, featuring an integrated smart assistant.',
+            architecture: {
+                services: [],
+                engineeringDecisions: []
             },
             links: []
         }
