@@ -127,6 +127,14 @@ for (const [name, render] of Object.entries(renderers)) {
     );
 }
 
+// Counts that appear in static markup must follow data.js, not drift from it.
+html = html.replace(/(data-filter-count="([\w-]+)">)\d+(<)/g, (_, open, filter, close) => {
+    const count = filter === 'all' ? PROJECTS.length : PROJECTS.filter((p) => p.categories.includes(filter)).length;
+    return `${open}${count}${close}`;
+});
+html = html.replace(/All \d+ Engineering Domains/g, `All ${SKILL_DOMAINS.length} Engineering Domains`);
+html = html.replace(/full \d+-domain matrix/g, `full ${SKILL_DOMAINS.length}-domain matrix`);
+
 /* ------------------------------------------------------ service worker ---- */
 
 let sw = read('service-worker.js');

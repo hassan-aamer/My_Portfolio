@@ -360,8 +360,8 @@
             {
                 id: 'all',
                 company: 'Full Career Timeline',
-                badge: 'ALL 3 ROLES',
-                role: 'Visual Innovate + Future Sword + Freelance',
+                badge: `ALL ${EXPERIENCE.length} ROLES`,
+                role: EXPERIENCE.map((exp) => exp.company).join(' + '),
                 period: 'Aug 2022 – Present'
             }
         ];
@@ -497,7 +497,7 @@
 
                     <div class="project-actions">
                         <button type="button" class="ctrl-btn ctrl-btn-accent" data-inspect-project="${escapeHtml(project.id)}">
-                            Inspect Architecture
+                            ${hasArchitectureDetails(project) ? 'Inspect Architecture' : 'View Details'}
                         </button>
                         ${project.links
                             .map(
@@ -519,6 +519,20 @@
         });
 
         bindTilt3D(gridEl);
+    }
+
+    function projectArchitecture(project) {
+        const arch = project.architecture || {};
+        return {
+            pattern: arch.pattern || '',
+            services: arch.services || [],
+            engineeringDecisions: arch.engineeringDecisions || []
+        };
+    }
+
+    function hasArchitectureDetails(project) {
+        const arch = projectArchitecture(project);
+        return Boolean(arch.pattern || arch.services.length || arch.engineeringDecisions.length);
     }
 
     function initProjectFilters() {
@@ -601,31 +615,42 @@
         subtitleEl.textContent = project.subtitle;
         titleEl.textContent = project.title;
 
+        // Projects without published architecture details simply omit those sections.
+        const arch = projectArchitecture(project);
+
         bodyEl.innerHTML = `
             <p class="panel-copy">${escapeHtml(project.summary)}</p>
 
-            <div class="modal-section-box">
+            ${
+                arch.pattern
+                    ? `<div class="modal-section-box">
                 <h4>Architecture Pattern</h4>
-                <p class="modal-pattern-copy">${escapeHtml(project.architecture.pattern)}</p>
-            </div>
+                <p class="modal-pattern-copy">${escapeHtml(arch.pattern)}</p>
+            </div>`
+                    : ''
+            }
 
-            <div class="modal-section-box">
+            ${
+                arch.services.length
+                    ? `<div class="modal-section-box">
                 <h4>Core Modules &amp; Services</h4>
                 <div class="inspector-stack">
-                    ${project.architecture.services
-                        .map((svc) => `<span class="tech-pill">${escapeHtml(svc)}</span>`)
-                        .join('')}
+                    ${arch.services.map((svc) => `<span class="tech-pill">${escapeHtml(svc)}</span>`).join('')}
                 </div>
-            </div>
+            </div>`
+                    : ''
+            }
 
-            <div class="modal-section-box">
+            ${
+                arch.engineeringDecisions.length
+                    ? `<div class="modal-section-box">
                 <h4>Key Engineering Decisions</h4>
                 <ul class="modal-decisions">
-                    ${project.architecture.engineeringDecisions
-                        .map((item) => `<li>${escapeHtml(item)}</li>`)
-                        .join('')}
+                    ${arch.engineeringDecisions.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
                 </ul>
-            </div>
+            </div>`
+                    : ''
+            }
 
             <div class="modal-section-box">
                 <h4>Technology Stack</h4>
@@ -745,7 +770,7 @@
                 activeLabelEl.textContent = domainObj ? domainObj.title : 'Filtered Domain';
                 resetBtn.hidden = false;
             } else {
-                activeLabelEl.textContent = 'All 12 Engineering Domains';
+                activeLabelEl.textContent = `All ${SKILL_DOMAINS.length} Engineering Domains`;
                 resetBtn.hidden = true;
             }
         }

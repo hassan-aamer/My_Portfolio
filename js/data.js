@@ -16,7 +16,7 @@
         linkedinDisplay: 'linkedin.com/in/hassan-mohamed-dev',
         githubUrl: 'https://github.com/hassan-aamer',
         githubDisplay: 'github.com/hassan-aamer',
-        cvPath: './Hassan Mohamed - Software Engineer CV.pdf',
+        cvPath: './Hassan_Mohamed_-_Software_Engineer_CV.pdf',
         summary: [
             'Backend Software Engineer with 5 years of production experience building scalable backend systems using Java/Spring Boot and PHP/Laravel.',
             'Experienced in RESTful APIs, Microservices, Modular Monoliths, Multi-Tenant SaaS, Clean Architecture, SOLID, and Design Patterns.',
@@ -483,19 +483,19 @@
                 {
                     title: 'Gasly — IoT Smart Gas & Logistics Ecosystem',
                     stack: 'Workerman TCP • Redis Queues • MySQL Spatial • Multi-Tenant',
-                    description: 'Engineered real-time telemetry ingestion via Workerman TCP (IoT-fitted gas cylinders reporting live consumption) and a central alert engine via Redis queues. Built B2B/B2C modules, multi-tenant distributor/branch networks, and optimized nearest-neighbor search using ST_Distance_Sphere() at the DB layer.',
+                    description: 'Engineered real-time telemetry ingestion via Workerman TCP (IoT-fitted gas cylinders reporting live consumption) and a central alert engine via Redis queues. Built B2B/B2C modules, multi-tenant distributor/branch networks, and shipping logistics. Optimized location-based distributor search using ST_Distance_Sphere(), moving distance calculation and nearest-neighbor filtering to the database layer.',
                     projectId: 'gasly'
                 },
                 {
                     title: 'Shift 7 — Multi-Tenant & Multi-Vendor E-Commerce',
                     stack: 'Laravel • MeiliSearch • QuickBooks • Geo-Pricing',
-                    description: 'Engineered a bilingual multi-tenant platform where every store runs its own dashboard for products, categories, staff roles, and incoming orders. Built map-based delivery pricing from live distance, dynamic coupons, QuickBooks integration, DB-layer query optimization, and MeiliSearch.',
+                    description: 'Engineered a bilingual multi-tenant platform where every store runs its own dashboard for products, categories, staff roles, and incoming orders. Built a map-based delivery engine pricing orders from live distance, dynamic discounts/coupons engine, complete order pipeline, and QuickBooks integration. Optimized product search queries by moving filtering and joins to the database layer, reducing unnecessary data retrieval and improving API performance. Integrated MeiliSearch.',
                     projectId: 'shift7'
                 },
                 {
                     title: 'SAWA Academy — Clinical ERP & EdTech Ecosystem',
                     stack: 'Clinical ERP • RBAC • Video Streaming • Fleet System',
-                    description: 'Built an ERP managing clinical assessments (VB-MAPP, ABLLS-R, Carolina), an automated specialist-to-room assignment algorithm (autoAssignSpecialist), session management, parents\' portal, full fleet/transportation system, strict RBAC, and secure video streaming.',
+                    description: 'Built an ERP managing clinical assessments (VB-MAPP, ABLLS-R, Carolina), an automated specialist-to-room assignment algorithm (autoAssignSpecialist), session management, parents\' portal, and full fleet/transportation system. Integrated SAWA Academy featuring strict Role-Based Access Control (RBAC), secure video streaming, and comprehensive student progress tracking.',
                     projectId: 'sawa'
                 },
                 {
@@ -507,13 +507,34 @@
                 {
                     title: 'Mursheed — Travel, Booking & Tourism Platform',
                     stack: 'MySQL/Redis Geo • Pusher WebSockets • Google Auth',
-                    description: 'Developed APIs allowing users to pre-book hotels, vehicles, and tours before arrival, with drivers and hotels managing their own listings. Implemented dual rating systems, trip statuses, spatial queries (MySQL/Redis Geo), and live chats via Pusher WebSockets.',
+                    description: 'Developed APIs allowing users to pre-book hotels, vehicles, and tours before arrival, with drivers and hotels managing their own listings. Implemented dual rating systems, trip statuses, and Google Auth. Leveraged spatial queries (MySQL/Redis Geo) and Pusher WebSockets for live chats.',
                     projectId: 'mursheed'
+                },
+                {
+                    title: 'Self-Hosted LLM Infrastructure',
+                    stack: 'Ollama • GPT-OSS 20B • Qwen3 Coder 30B • ALLaM 7B',
+                    description: 'Deployed and operate open-source LLMs (GPT-OSS 20B, Qwen3 Coder 30B, ALLaM 7B for Arabic) on company servers using Ollama, serving as the shared AI layer integrated across production projects through an internal API.'
                 },
                 {
                     title: 'DevOps & Infrastructure Automation',
                     stack: 'CI/CD • GitHub Actions • Automated Releases',
-                    description: 'Automated deployments with CI/CD pipelines, eliminating manual server pulls and streamlining the production release process.'
+                    description: 'Automated deployments with CI/CD, eliminating manual server pulls and streamlining the release process.'
+                }
+            ]
+        },
+        {
+            id: 'zon-net',
+            company: 'Zon Net Digital Solutions',
+            location: 'Egypt (Remote)',
+            role: 'Backend Software Engineer (Part-time)',
+            period: 'Jan 2026 – Sep 2026',
+            badge: 'PART-TIME',
+            summary: 'Delivered the backend architecture and infrastructure for an interactive e-learning platform in a remote engagement.',
+            highlights: [
+                {
+                    title: 'Dolphin Education Platform',
+                    stack: 'E-Learning Backend • Scalable Schemas • Certificate of Appreciation',
+                    description: 'Designed the backend architecture and scalable database schemas for an interactive e-learning platform. Received a formal Certificate of Appreciation (Jun 2026) in recognition of efficiency and excellence in developing the platform\'s backend infrastructure and software architecture.'
                 }
             ]
         },
@@ -556,35 +577,9 @@
                     description: 'Migrated a high-volume native PHP platform to secure PDO instances, re-indexed core queries, rebuilt permissions and reporting, and developed external APIs.'
                 },
                 {
-                    title: 'Corporate Platform & Bilingual CMS',
+                    title: 'Corporate Platform & CMS',
                     stack: 'RTL/LTR CMS • SEO Automation • Rule-Based Chatbot',
                     description: 'Built a bilingual (RTL/LTR) CMS with services/packages management, SEO metadata automations, FAQ, media management, and an interactive rule-based client chatbot.'
-                }
-            ]
-        },
-        {
-            id: 'freelance',
-            company: 'Freelance Backend Developer',
-            location: 'Remote',
-            role: 'Backend Consultant & API Engineer',
-            period: 'Mar 2024 – Present',
-            badge: 'CONSULTING',
-            summary: 'Deliver backend architectural consulting, API development, and legacy performance refactoring for select regional clients.',
-            highlights: [
-                {
-                    title: 'On-Demand Bus & Room Booking Platform',
-                    stack: 'Digital Wallets • Code Matching • DB Query Optimization',
-                    description: 'Engineered reservation systems with passenger-driver code matching and digital wallets. Optimized booking search by moving filtering and joins to the database layer, reducing unnecessary data retrieval and improving API response time.'
-                },
-                {
-                    title: 'Dolphin Education Platform',
-                    stack: 'E-Learning Architecture • Scalable Schemas • Certificate of Appreciation',
-                    description: 'Designed backend architecture and scalable database schemas for an interactive e-learning platform, receiving a formal Certificate of Appreciation for delivery excellence.'
-                },
-                {
-                    title: 'Agency E-Commerce Store Builds',
-                    stack: 'Laravel • Payment Gateways • Custom Coupon Engines',
-                    description: 'Engineered bespoke backends using Laravel, integrating third-party payment gateways, custom promotional coupon engines, and clean service abstractions.'
                 }
             ]
         }
@@ -633,6 +628,34 @@
             links: [
                 { label: 'GitHub Repository', url: 'https://github.com/hassan-aamer/BookFlex-Microservices', type: 'github' }
             ]
+        },
+        {
+            id: 'pos-saas',
+            title: 'POS SaaS Platform',
+            subtitle: 'SaaS Point of Sale',
+            categories: ['php'],
+            primaryStack: 'PHP • Laravel • MySQL • Redis',
+            featured: false,
+            summary: 'SaaS point-of-sale (POS) platform built with PHP and Laravel, backed by MySQL and Redis.',
+            architecture: {
+                services: [],
+                engineeringDecisions: []
+            },
+            links: []
+        },
+        {
+            id: 'crm-saas',
+            title: 'CRM SaaS Platform',
+            subtitle: 'SaaS CRM with Smart Assistant',
+            categories: ['php', 'ai'],
+            primaryStack: 'PHP • Laravel • MySQL • Redis',
+            featured: false,
+            summary: 'SaaS customer relationship management (CRM) platform built with PHP and Laravel, backed by MySQL and Redis, featuring an integrated smart assistant.',
+            architecture: {
+                services: [],
+                engineeringDecisions: []
+            },
+            links: []
         },
         {
             id: 'spring-ecommerce',
@@ -877,6 +900,15 @@
             ]
         },
         {
+            id: 'frontend',
+            title: 'Frontend',
+            accent: 'violet',
+            items: [
+                'Vue.js 3 (Composition API, Pinia, Vue Router)', 'Inertia.js',
+                'JavaScript (ES6+)', 'HTML5', 'CSS3'
+            ]
+        },
+        {
             id: 'architecture',
             title: 'Software Architecture & Design',
             accent: 'cyan',
@@ -947,7 +979,7 @@
             title: 'Search & Tools',
             accent: 'cyan',
             items: [
-                'Elasticsearch', 'MeiliSearch', 'Maven', 'Git',
+                'Elasticsearch', 'Maven', 'Git',
                 'GitHub', 'GitLab', 'Bitbucket', 'Postman', 'Jira'
             ]
         },
@@ -956,8 +988,8 @@
             title: 'AI Integration',
             accent: 'amber',
             items: [
-                'LLM API Integration', 'Prompt Engineering',
-                'GitHub Copilot', 'Workflow Automation (n8n)'
+                'Self-Hosted LLMs (Ollama, GPT-OSS, Qwen3, ALLaM)', 'LLM API Integration',
+                'Prompt Engineering', 'Workflow Automation (n8n)'
             ]
         }
     ];
@@ -993,6 +1025,9 @@
         { label: 'PHPUnit', domain: 'testing', weight: 0.95 },
         { label: 'JMeter & k6', domain: 'testing', weight: 0.98 },
         { label: 'LLM APIs', domain: 'ai', weight: 1.05 },
+        { label: 'Ollama LLMs', domain: 'ai', weight: 1.0 },
+        { label: 'Vue.js 3', domain: 'frontend', weight: 1.0 },
+        { label: 'Inertia.js', domain: 'frontend', weight: 0.95 },
         { label: 'n8n Automation', domain: 'ai', weight: 0.98 },
         { label: 'SQL Tuning', domain: 'databases', weight: 1.1 }
     ];
